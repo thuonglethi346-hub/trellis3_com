@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/trellis3_com",
+  "description": "Metadata package for https://www.trellis3.com.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.trellis3.com",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\": "php/src/"
+    }
+  },
+  "keywords": [
+    "trellis3_com"
+  ]
+}
